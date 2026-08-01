@@ -1,0 +1,28 @@
+# config.yml
+# Default settings for Backtester.py
+# Any value here can be left out entirely; the script falls back to
+# built-in defaults for anything missing.
+
+# --- Date range -------------------------------------------------------
+# Leave start_date blank to use lookback_days counting back from today.
+start_date: null
+lookback_days: 730       # ~2 years of history
+end_date: null            # null = today
+
+# --- Capital / sizing ---------------------------------------------------
+capital: 10000.0            # starting capital, applied per symbol
+position_size_pct: 100.0    # % of capital used per trade
+commission_pct: 0.0         # flat % commission per trade side (optional)
+
+# --- Indicator settings ---------------------------------------------------
+rsi_period: 14
+rsi_oversold: 35            # RSI below this counts as a bullish point
+
+sma_short: 20
+sma_long: 50
+
+macd_fast: 12
+macd_slow: 26
+macd_signal: 9
+
+volume_avg_period: 20       # lookback for the volume moving average
